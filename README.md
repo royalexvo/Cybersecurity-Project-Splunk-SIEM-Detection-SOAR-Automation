@@ -1,195 +1,194 @@
-#Cybersecurity Project – Splunk SIEM Detection & SOAR Automation
+<h1>Cybersecurity Project – Splunk SIEM Detection & SOAR Automation</h1>
 
-## 📌 Project Overview
+<h2>Description</h2>
 
-This project demonstrates the implementation and use of a Security Information and Event Management (SIEM) environment for security monitoring, log analysis, threat detection, investigation, and automated response.
+This project documents the implementation and use of a Splunk Security Information and Event Management (SIEM) environment for security monitoring, log analysis, threat detection, investigation, and automated response. The goal of this project is to develop hands-on experience using SIEM and SOAR technologies within a cybersecurity environment.
 
-The project begins with learning and configuring Splunk fundamentals before progressing into security-focused log analysis, dashboard creation, detection engineering, and SOAR automation. The final phase integrates the Active Directory environment from my previous project to detect and respond to simulated Active Directory attacks.
+<br />The project begins with learning Splunk fundamentals, including data ingestion, parsing, fields, indexes, sourcetypes, and Splunk Processing Language (SPL). These skills will then be applied to HTTP and DNS log analysis, security dashboards, detection development, alerting, and automated incident response.
 
----
+<br />The final phase will integrate the Active Directory environment from the Active Directory Attack & Defense project with Splunk. This will allow previously simulated Active Directory attacks, including Kerberoasting and password spraying, to be monitored and detected through the SIEM and incorporated into automated response workflows.
 
-## 🖥️ Technologies
+<br />The project is divided into the following phases:
+- <b>Phase 1 – Splunk SIEM Fundamentals & Environment Setup</b>
+- <b>Phase 2 – Data Ingestion, Parsing & SPL Analysis</b>
+- <b>Phase 3 – HTTP & DNS Security Log Analysis</b>
+- <b>Phase 4 – Security Dashboards, Detections & Alerting</b>
+- <b>Phase 5 – SOAR & Automated Incident Response</b>
+- <b>Phase 6 – Active Directory SIEM Integration & Automated Response</b>
 
-- Splunk
-- Splunk Processing Language (SPL)
-- Windows Server 2022
-- Windows 11
-- Active Directory Domain Services
-- Windows Event Logs
-- HTTP Logs
-- DNS Logs
-- SOAR / Security Automation
-- Additional tools introduced throughout the project
+This project provides hands-on experience with the process of collecting security telemetry, analyzing events, developing detections, investigating suspicious activity, and building automated security response workflows.
+<br />
 
----
 
-## 🎯 Project Objectives
+<h2>Languages and Utilities Used</h2>
 
-- Develop practical experience using a SIEM platform.
-- Understand how security data is collected, parsed, and searched.
-- Develop proficiency with fundamental SPL queries.
-- Analyze HTTP and DNS security logs.
-- Create security dashboards and visualizations.
-- Develop security detections and alerts.
-- Investigate suspicious activity using SIEM data.
-- Explore SOAR and automated incident response.
-- Integrate Active Directory telemetry and detect previously simulated attacks.
+- <b>Splunk</b>
+- <b>Splunk Processing Language (SPL)</b>
+- <b>PowerShell</b>
+- <b>Windows Event Viewer</b>
+- <b>Active Directory Domain Services (AD DS)</b>
+- <b>HTTP Logs</b>
+- <b>DNS Logs</b>
+- <b>SOAR / Security Automation Tools</b>
+- <b>Additional security tools introduced throughout the project</b>
 
----
 
-# 📚 Project Phases
+<h2>Environments Used</h2>
 
-## Phase 1 – Splunk SIEM Fundamentals & Environment Setup
+- <b>Host Operating System: Windows 10 / Windows 11</b>
+- <b>Virtualization Platform: Oracle VirtualBox</b>
+- <b>Domain Controller: Windows Server 2022</b>
+- <b>Domain Workstation: Windows 11</b>
+- <b>Splunk SIEM Environment</b>
 
-Build the Splunk environment and develop an understanding of the core concepts required to work with security data.
 
-Topics include:
+<h2>Project Phases:</h2>
 
-- Splunk installation and configuration
-- Splunk interface
-- Data ingestion
-- Indexes
-- Sourcetypes
-- Events
-- Fields
-- Basic SPL searches
-- Search filtering
-- Common SPL commands
-- Understanding the Splunk data pipeline
+<h3>Phase 1 – Splunk SIEM Fundamentals & Environment Setup</h3>
 
-🔗 **[View Phase 1 – Splunk SIEM Fundamentals & Environment Setup](REPLACE-WITH-PHASE-1-REPOSITORY-LINK)**
+Build and configure the Splunk environment while developing an understanding of the fundamental concepts required to collect, search, and analyze security data.
 
----
+Topics covered:
+- <b>Splunk installation and configuration</b>
+- <b>Splunk interface</b>
+- <b>Data ingestion</b>
+- <b>Indexes</b>
+- <b>Sourcetypes</b>
+- <b>Events and fields</b>
+- <b>Basic SPL searches</b>
+- <b>Search filtering</b>
+- <b>Common SPL commands</b>
+- <b>Splunk data pipeline</b>
 
-## Phase 2 – Data Ingestion, Parsing & SPL Analysis
+<a href="REPLACE-WITH-PHASE-1-REPOSITORY-LINK">View Phase 1 – Splunk SIEM Fundamentals & Environment Setup</a>
 
-Develop a deeper understanding of how raw security data becomes searchable information within a SIEM.
+<br />
 
-Topics include:
+<h3>Phase 2 – Data Ingestion, Parsing & SPL Analysis</h3>
 
-- Log ingestion
-- Raw event data
-- Data parsing
-- Field extraction
-- Search-time fields
-- SPL queries
-- Filtering and transforming results
-- Statistical analysis
-- Tables and visualizations
-- Time-based analysis
+Explore how raw log data is collected, parsed, organized, and transformed into searchable security information within Splunk.
 
-🔗 **[View Phase 2 – Data Ingestion, Parsing & SPL Analysis](REPLACE-WITH-PHASE-2-REPOSITORY-LINK)**
+Topics covered:
+- <b>Log ingestion</b>
+- <b>Raw event data</b>
+- <b>Data parsing</b>
+- <b>Field extraction</b>
+- <b>Search-time fields</b>
+- <b>SPL queries</b>
+- <b>Filtering and transforming results</b>
+- <b>Statistical analysis</b>
+- <b>Tables and visualizations</b>
+- <b>Time-based analysis</b>
 
----
+<a href="REPLACE-WITH-PHASE-2-REPOSITORY-LINK">View Phase 2 – Data Ingestion, Parsing & SPL Analysis</a>
 
-## Phase 3 – HTTP & DNS Security Log Analysis
+<br />
 
-Use Splunk to investigate HTTP and DNS data and identify suspicious or unusual activity.
+<h3>Phase 3 – HTTP & DNS Security Log Analysis</h3>
 
-Topics include:
+Analyze HTTP and DNS log data within Splunk to identify suspicious activity and develop practical security investigation skills.
 
-- HTTP log analysis
-- HTTP methods
-- Status codes
-- Source IP analysis
-- URI analysis
-- User-agent analysis
-- DNS log analysis
-- DNS queries and responses
-- Domain analysis
-- Suspicious query patterns
-- Security investigation using SPL
+Topics covered:
+- <b>HTTP log analysis</b>
+- <b>HTTP methods and status codes</b>
+- <b>Source IP analysis</b>
+- <b>URI analysis</b>
+- <b>User-agent analysis</b>
+- <b>DNS log analysis</b>
+- <b>DNS queries and responses</b>
+- <b>Domain analysis</b>
+- <b>Suspicious query patterns</b>
+- <b>Security investigations using SPL</b>
 
-🔗 **[View Phase 3 – HTTP & DNS Security Log Analysis](REPLACE-WITH-PHASE-3-REPOSITORY-LINK)**
+<a href="REPLACE-WITH-PHASE-3-REPOSITORY-LINK">View Phase 3 – HTTP & DNS Security Log Analysis</a>
 
----
+<br />
 
-## Phase 4 – Security Dashboards, Detections & Alerting
+<h3>Phase 4 – Security Dashboards, Detections & Alerting</h3>
 
-Transform collected security data into useful monitoring capabilities for identifying and investigating suspicious activity.
+Use collected security data to create dashboards, detection queries, and alerts for identifying and investigating suspicious activity.
 
-Topics include:
+Topics covered:
+- <b>Security dashboards</b>
+- <b>Dashboard panels and visualizations</b>
+- <b>Detection queries</b>
+- <b>Detection logic</b>
+- <b>Alert creation</b>
+- <b>Alert thresholds</b>
+- <b>False-positive analysis</b>
+- <b>Investigation workflows</b>
+- <b>Security monitoring</b>
 
-- Security dashboards
-- Panels and visualizations
-- Detection queries
-- Detection logic
-- Alert creation
-- Alert thresholds
-- False-positive considerations
-- Investigation workflows
-- Security monitoring
+<a href="REPLACE-WITH-PHASE-4-REPOSITORY-LINK">View Phase 4 – Security Dashboards, Detections & Alerting</a>
 
-🔗 **[View Phase 4 – Security Dashboards, Detections & Alerting](REPLACE-WITH-PHASE-4-REPOSITORY-LINK)**
+<br />
 
----
+<h3>Phase 5 – SOAR & Automated Incident Response</h3>
 
-## Phase 5 – SOAR & Automated Incident Response
+Explore Security Orchestration, Automation, and Response (SOAR) by developing workflows that respond to security detections and assist with incident investigation and remediation.
 
-Explore security orchestration and automation by developing workflows that respond to security detections.
+Topics covered:
+- <b>SOAR concepts</b>
+- <b>Automated response workflows</b>
+- <b>Detection-to-response workflows</b>
+- <b>Alert enrichment</b>
+- <b>Alert triage</b>
+- <b>Automated remediation</b>
+- <b>Analyst approval workflows</b>
+- <b>False-positive considerations</b>
+- <b>Testing and validation</b>
 
-Topics include:
+<a href="REPLACE-WITH-PHASE-5-REPOSITORY-LINK">View Phase 5 – SOAR & Automated Incident Response</a>
 
-- SOAR concepts
-- Automated response workflows
-- Detection-to-response workflows
-- Enrichment
-- Alert triage
-- Automated remediation
-- Analyst approval workflows
-- False-positive considerations
-- Testing and validation
+<br />
 
-🔗 **[View Phase 5 – SOAR & Automated Incident Response](REPLACE-WITH-PHASE-5-REPOSITORY-LINK)**
+<h3>Phase 6 – Active Directory SIEM Integration & Automated Response</h3>
 
----
+Integrate the Active Directory environment from the Active Directory Attack & Defense project with Splunk. Monitor Windows and Domain Controller security events, recreate previously tested attacks, develop SIEM detections, and explore automated response workflows.
 
-## Phase 6 – Active Directory SIEM Integration & Automated Response
+Topics covered:
+- <b>Windows Security Event ingestion</b>
+- <b>Domain Controller log monitoring</b>
+- <b>Active Directory authentication monitoring</b>
+- <b>Kerberos event analysis</b>
+- <b>Kerberoasting detection</b>
+- <b>Password spraying detection</b>
+- <b>Detection rule development</b>
+- <b>Alert generation</b>
+- <b>SIEM investigation</b>
+- <b>SOAR response workflows</b>
+- <b>Automated and analyst-approved response</b>
+- <b>Detection and response validation</b>
 
-Integrate the Active Directory environment created in the Active Directory Attack & Defense project with Splunk and use SIEM telemetry to detect previously simulated attacks.
+<a href="REPLACE-WITH-PHASE-6-REPOSITORY-LINK">View Phase 6 – Active Directory SIEM Integration & Automated Response</a>
 
-Topics include:
+<br />
 
-- Windows Security Event ingestion
-- Domain Controller log monitoring
-- Active Directory authentication monitoring
-- Kerberos event analysis
-- Kerberoasting detection
-- Password spraying detection
-- Detection rule development
-- Alert generation
-- SIEM investigation
-- SOAR response workflows
-- Automated and analyst-approved response
-- Detection and response validation
 
-🔗 **[View Phase 6 – Active Directory SIEM Integration & Automated Response](REPLACE-WITH-PHASE-6-REPOSITORY-LINK)**
+<h2>Related Project</h2>
 
----
+The Active Directory environment monitored during the final phase of this project is developed and tested as part of the Active Directory Attack & Defense project.
 
-## 🔗 Related Project
+<a href="REPLACE-WITH-ACTIVE-DIRECTORY-PROJECT-LINK">Cybersecurity Project – Active Directory Attack & Defense</a>
 
-The Active Directory environment monitored during the final phase of this project was developed and attacked as part of my Active Directory Attack & Defense project.
+<br />
 
-🔗 **[Cybersecurity Project – Active Directory Attack & Defense](REPLACE-WITH-ACTIVE-DIRECTORY-PROJECT-LINK)**
 
----
+<h2>Skills Developed</h2>
 
-## 🧠 Skills Developed
-
-- Security Information and Event Management (SIEM)
-- Splunk
-- Splunk Processing Language (SPL)
-- Log Analysis
-- Data Parsing
-- Security Monitoring
-- Detection Engineering
-- Dashboard Development
-- Alert Development
-- HTTP Analysis
-- DNS Analysis
-- Windows Event Log Analysis
-- Active Directory Monitoring
-- Incident Investigation
-- Security Orchestration and Automation (SOAR)
-- Automated Incident Response
+- <b>Security Information and Event Management (SIEM)</b>
+- <b>Splunk</b>
+- <b>Splunk Processing Language (SPL)</b>
+- <b>Log Analysis</b>
+- <b>Data Parsing</b>
+- <b>Security Monitoring</b>
+- <b>Detection Engineering</b>
+- <b>Dashboard Development</b>
+- <b>Alert Development</b>
+- <b>HTTP Analysis</b>
+- <b>DNS Analysis</b>
+- <b>Windows Event Log Analysis</b>
+- <b>Active Directory Monitoring</b>
+- <b>Incident Investigation</b>
+- <b>Security Orchestration, Automation, and Response (SOAR)</b>
+- <b>Automated Incident Response</b>
