@@ -17,8 +17,6 @@ The final phase will integrate the Active Directory environment from the Active 
 - <b>Phase 6 – Active Directory SIEM Integration & Automated Response</b>
 
 This project provides hands-on experience with the process of collecting security telemetry, analyzing events, developing detections, investigating suspicious activity, and building automated security response workflows.
-<br />
-
 
 <h2>Languages and Utilities Used</h2>
 
