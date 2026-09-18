@@ -1,4 +1,4 @@
-# 🔎 Cybersecurity Project – Splunk SIEM Detection & SOAR Automation
+#Cybersecurity Project – Splunk SIEM Detection & SOAR Automation
 
 ## 📌 Project Overview
 
