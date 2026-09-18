@@ -8,7 +8,7 @@ The project begins with learning Splunk fundamentals, including data ingestion, 
 
 The final phase will integrate the Active Directory environment from the Active Directory Attack & Defense project with Splunk. This will allow previously simulated Active Directory attacks, including Kerberoasting and password spraying, to be monitored and detected through the SIEM and incorporated into automated response workflows.
 
-<br />The project is divided into the following phases:
+The project is divided into the following phases:
 - <b>Phase 1 – Splunk SIEM Fundamentals & Environment Setup</b>
 - <b>Phase 2 – Data Ingestion, Parsing & SPL Analysis</b>
 - <b>Phase 3 – HTTP & DNS Security Log Analysis</b>
