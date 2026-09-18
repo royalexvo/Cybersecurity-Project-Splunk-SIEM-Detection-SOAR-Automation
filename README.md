@@ -62,8 +62,6 @@ Topics covered:
 
 <a href="REPLACE-WITH-PHASE-1-REPOSITORY-LINK">View Phase 1 – Splunk SIEM Fundamentals & Environment Setup</a>
 
-<br />
-
 <h3>Phase 2 – Data Ingestion, Parsing & SPL Analysis</h3>
 
 Explore how raw log data is collected, parsed, organized, and transformed into searchable security information within Splunk.
@@ -81,8 +79,6 @@ Topics covered:
 - <b>Time-based analysis</b>
 
 <a href="REPLACE-WITH-PHASE-2-REPOSITORY-LINK">View Phase 2 – Data Ingestion, Parsing & SPL Analysis</a>
-
-<br />
 
 <h3>Phase 3 – HTTP & DNS Security Log Analysis</h3>
 
@@ -102,8 +98,6 @@ Topics covered:
 
 <a href="REPLACE-WITH-PHASE-3-REPOSITORY-LINK">View Phase 3 – HTTP & DNS Security Log Analysis</a>
 
-<br />
-
 <h3>Phase 4 – Security Dashboards, Detections & Alerting</h3>
 
 Use collected security data to create dashboards, detection queries, and alerts for identifying and investigating suspicious activity.
@@ -120,8 +114,6 @@ Topics covered:
 - <b>Security monitoring</b>
 
 <a href="REPLACE-WITH-PHASE-4-REPOSITORY-LINK">View Phase 4 – Security Dashboards, Detections & Alerting</a>
-
-<br />
 
 <h3>Phase 5 – SOAR & Automated Incident Response</h3>
 
@@ -162,17 +154,11 @@ Topics covered:
 
 <a href="REPLACE-WITH-PHASE-6-REPOSITORY-LINK">View Phase 6 – Active Directory SIEM Integration & Automated Response</a>
 
-<br />
-
-
 <h2>Related Project</h2>
 
 The Active Directory environment monitored during the final phase of this project is developed and tested as part of the Active Directory Attack & Defense project.
 
 <a href="REPLACE-WITH-ACTIVE-DIRECTORY-PROJECT-LINK">Cybersecurity Project – Active Directory Attack & Defense</a>
-
-<br />
-
 
 <h2>Skills Developed</h2>
 
