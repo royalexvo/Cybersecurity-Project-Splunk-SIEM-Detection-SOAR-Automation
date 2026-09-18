@@ -132,8 +132,6 @@ Topics covered:
 
 <a href="REPLACE-WITH-PHASE-5-REPOSITORY-LINK">View Phase 5 – SOAR & Automated Incident Response</a>
 
-<br />
-
 <h3>Phase 6 – Active Directory SIEM Integration & Automated Response</h3>
 
 Integrate the Active Directory environment from the Active Directory Attack & Defense project with Splunk. Monitor Windows and Domain Controller security events, recreate previously tested attacks, develop SIEM detections, and explore automated response workflows.
