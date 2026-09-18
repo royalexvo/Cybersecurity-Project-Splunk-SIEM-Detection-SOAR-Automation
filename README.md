@@ -4,9 +4,9 @@
 
 This project documents the implementation and use of a Splunk Security Information and Event Management (SIEM) environment for security monitoring, log analysis, threat detection, investigation, and automated response. The goal of this project is to develop hands-on experience using SIEM and SOAR technologies within a cybersecurity environment.
 
-<br />The project begins with learning Splunk fundamentals, including data ingestion, parsing, fields, indexes, sourcetypes, and Splunk Processing Language (SPL). These skills will then be applied to HTTP and DNS log analysis, security dashboards, detection development, alerting, and automated incident response.
+The project begins with learning Splunk fundamentals, including data ingestion, parsing, fields, indexes, sourcetypes, and Splunk Processing Language (SPL). These skills will then be applied to HTTP and DNS log analysis, security dashboards, detection development, alerting, and automated incident response.
 
-<br />The final phase will integrate the Active Directory environment from the Active Directory Attack & Defense project with Splunk. This will allow previously simulated Active Directory attacks, including Kerberoasting and password spraying, to be monitored and detected through the SIEM and incorporated into automated response workflows.
+The final phase will integrate the Active Directory environment from the Active Directory Attack & Defense project with Splunk. This will allow previously simulated Active Directory attacks, including Kerberoasting and password spraying, to be monitored and detected through the SIEM and incorporated into automated response workflows.
 
 <br />The project is divided into the following phases:
 - <b>Phase 1 – Splunk SIEM Fundamentals & Environment Setup</b>
