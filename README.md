@@ -58,7 +58,7 @@ Topics covered:
 - <b>Common SPL commands</b>
 - <b>Splunk data pipeline</b>
 
-<a href="REPLACE-WITH-PHASE-1-REPOSITORY-LINK">View Phase 1 – Splunk SIEM Fundamentals & Environment Setup</a>
+<a href="https://github.com/royalexvo/Splunk-SIEM-Detection-SOAR-Automation-Phase-1.git">View Phase 1 – Splunk SIEM Fundamentals & Environment Setup</a>
 
 <h3>Phase 2 – Data Ingestion, Parsing & SPL Analysis</h3>
 
@@ -76,7 +76,7 @@ Topics covered:
 - <b>Tables and visualizations</b>
 - <b>Time-based analysis</b>
 
-<a href="REPLACE-WITH-PHASE-2-REPOSITORY-LINK">View Phase 2 – Data Ingestion, Parsing & SPL Analysis</a>
+<a href="https://github.com/royalexvo/Splunk-SIEM-Detection-SOAR-Automation-Phase-2.git">View Phase 2 – Data Ingestion, Parsing & SPL Analysis</a>
 
 <h3>Phase 3 – HTTP & DNS Security Log Analysis</h3>
 
@@ -94,7 +94,7 @@ Topics covered:
 - <b>Suspicious query patterns</b>
 - <b>Security investigations using SPL</b>
 
-<a href="REPLACE-WITH-PHASE-3-REPOSITORY-LINK">View Phase 3 – HTTP & DNS Security Log Analysis</a>
+<a href="https://github.com/royalexvo/Splunk-SIEM-Detection-SOAR-Automation-Phase-3.git">View Phase 3 – HTTP & DNS Security Log Analysis</a>
 
 <h3>Phase 4 – Security Dashboards, Detections & Alerting</h3>
 
@@ -111,7 +111,7 @@ Topics covered:
 - <b>Investigation workflows</b>
 - <b>Security monitoring</b>
 
-<a href="REPLACE-WITH-PHASE-4-REPOSITORY-LINK">View Phase 4 – Security Dashboards, Detections & Alerting</a>
+<a href="https://github.com/royalexvo/Splunk-SIEM-Detection-SOAR-Automation-Phase-4.git">View Phase 4 – Security Dashboards, Detections & Alerting</a>
 
 <h3>Phase 5 – SOAR & Automated Incident Response</h3>
 
@@ -128,7 +128,7 @@ Topics covered:
 - <b>False-positive considerations</b>
 - <b>Testing and validation</b>
 
-<a href="REPLACE-WITH-PHASE-5-REPOSITORY-LINK">View Phase 5 – SOAR & Automated Incident Response</a>
+<a href="https://github.com/royalexvo/Splunk-SIEM-Detection-SOAR-Automation-Phase-5.git">View Phase 5 – SOAR & Automated Incident Response</a>
 
 <h3>Phase 6 – Active Directory SIEM Integration & Automated Response</h3>
 
@@ -148,13 +148,13 @@ Topics covered:
 - <b>Automated and analyst-approved response</b>
 - <b>Detection and response validation</b>
 
-<a href="REPLACE-WITH-PHASE-6-REPOSITORY-LINK">View Phase 6 – Active Directory SIEM Integration & Automated Response</a>
+<a href="https://github.com/royalexvo/Splunk-SIEM-Detection-SOAR-Automation-Phase-6.git">View Phase 6 – Active Directory SIEM Integration & Automated Response</a>
 
 <h2>Related Project</h2>
 
 The Active Directory environment monitored during the final phase of this project is developed and tested as part of the Active Directory Attack & Defense project.
 
-<a href="REPLACE-WITH-ACTIVE-DIRECTORY-PROJECT-LINK">Cybersecurity Project – Active Directory Attack & Defense</a>
+<a href="https://github.com/royalexvo/Cybersecurity-Project-Active-Directory-Attack-Defense.git">Cybersecurity Project – Active Directory Attack & Defense</a>
 
 <h2>Skills Developed</h2>
 
